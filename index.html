@@ -1,0 +1,137 @@
+Ótima ideia. Se você quer **impressionar numa feira**, a melhor estratégia é um **site simples, bonito e interativo** — sem depender de coisas pagas. Vou te dar **um site completo em HTML + CSS** que você só precisa **copiar e colar**. Ele funciona de graça no navegador e depois você pode hospedar no **GitHub Pages** ou incorporar no **Google Sites** se quiser.
+
+Tema: **Bistrô francês inspirado em Ratatouille** 🐀🍷
+Com botões para:
+
+* Menu
+* Experimento Sensorial
+* Cardápio Científico
+* Quiz gastronômico
+* Ciência dos Sabores
+* Livro de receitas
+
+---
+
+# PASSO 1 — Criar o arquivo do site
+
+1. Clique com botão direito no computador
+2. **Novo → Documento de texto**
+3. Renomeie para:
+
+```
+bistro.html
+```
+
+---
+
+# PASSO 2 — Copie TODO esse código
+
+Cole dentro do arquivo:
+
+```html
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<title>Bistrô Sensorial do Remy</title>
+
+<style>
+
+body{
+font-family: Georgia, serif;
+background:#f5efe6;
+margin:0;
+text-align:center;
+}
+
+header{
+background:#7b1e1e;
+color:white;
+padding:40px;
+font-size:40px;
+}
+
+nav{
+margin:30px;
+}
+
+button{
+background:#b22222;
+color:white;
+border:none;
+padding:15px 30px;
+margin:10px;
+font-size:18px;
+cursor:pointer;
+border-radius:8px;
+}
+
+button:hover{
+background:#8b0000;
+}
+
+section{
+display:none;
+padding:30px;
+}
+
+.active{
+display:block;
+}
+
+.menu-item{
+background:white;
+padding:20px;
+margin:15px auto;
+width:60%;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+</style>
+
+<script>
+
+function abrir(secao){
+document.querySelectorAll("section").forEach(s=>s.classList.remove("active"))
+document.getElementById(secao).classList.add("active")
+}
+
+</script>
+
+</head>
+
+<body>
+
+<header>
+Bistrô Sensorial do Remy 🍷
+</header>
+
+<nav>
+
+<button onclick="abrir('menu')">Menu</button>
+
+<button onclick="abrir('experimento')">Experimento Sensorial</button>
+
+<button onclick="abrir('cardapio')">Cardápio Científico</button>
+
+<button onclick="abrir('quiz')">Perfil Gastronômico</button>
+
+<button onclick="abrir('ciencia')">A Ciência dos Sabores</button>
+
+<button onclick="abrir('receitas')">Livro de Receitas</button>
+
+</nav>
+
+<section id="menu" class="active">
+
+<h2>Menu inspirado em Ratatouille</h2>
+
+<div class="menu-item">
+<h3>Ratatouille</h3>
+<p>Legumes assados em camadas. Um prato clássico da culinária francesa.</p>
+</div>
+
+<div class="menu-item">
+<h3>Sopa Francesa de Ceb
+```
